@@ -5096,7 +5096,7 @@ function startScreen(){
     </div>
     <button class="btn" id="go" ${(!state.name||!state.examId)?"disabled":""}>ابدأ الامتحان</button>
     <button class="btn ghost sm" id="lb">🏆 لوحة الشرف</button>
-    <p class="hint">امتحانات تفاعلية لمراجعة Hello Plus 2 — الصف الثاني الإعدادي — الترم الأول. 14 امتحان، وكل امتحان 25 سؤالًا والدرجة الكاملة 30.</p>
+    <p class="hint">امتحانات تفاعلية لمراجعة Hello Plus 2 — الصف الثاني الإعدادي — الترم الأول. 16 امتحانًا، وكل امتحان 25 سؤالًا والدرجة الكاملة 30.</p>
   </div>`;
   $("#nm").addEventListener("input", e=>{ state.name=e.target.value; $("#go").disabled = !(state.name.trim() && state.examId); });
   app.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{ state.group=b.dataset.g; startScreen(); });
